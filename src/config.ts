@@ -11,7 +11,6 @@ export const siteConfig = {
  awards:[
   {name:'Jilin University Scholarship',zh:'吉林大学校奖学金',detail:'Three consecutive years · 2022–2024',detailZh:'连续三年获得 · 2022–2024'},
   {name:'Outstanding Graduate',zh:'优秀毕业生',detail:'Jilin University · 2025',detailZh:'吉林大学 · 2025'},
-  {name:'Third Prize · Jilin Provincial University Mathematics Competition',zh:'吉林省大学生数学竞赛三等奖',detail:'2022',detailZh:'2022'}
  ],
  projects:[
  {name:'Learning with symmetry',zh:'让神经网络理解对称性',type:'Geometric deep learning',status:'Course project · 2026',slug:'equivariant-cnn-mnist',branch:'master',icon:'symmetry',description:'When should a model ignore orientation—and when does orientation carry the answer? I studied C₄-equivariant CNNs and group restriction through controlled MNIST experiments.',descriptionZh:'方向何时无关紧要，何时又决定答案？通过受控 MNIST 实验，我研究了 C₄ 等变卷积网络，以及群限制如何处理 6 与 9 的方向歧义。',detail:'My work: literature seminar, controlled 2×2 benchmarks, C₄ → {e} restriction experiments, and the technical report.',detailZh:'我的工作：文献研读与组内报告、2×2 受控实验、C₄ → {e} 群限制实验，以及技术报告。',tags:['Equivariance','Representation theory','PyTorch'],report:'reports/team_presentation.pdf'},
