@@ -1,0 +1,15 @@
+---
+const {zh = false} = Astro.props;
+const t = (en:string, cn:string) => zh ? cn : en;
+const explorations = [
+  {title:'Logic & the limits of computation',zh:'逻辑与计算的边界',body:'I use AI to work through Turing machines, the proof of Gödel’s incompleteness theorem, and questions in computational complexity—from P versus NP to the Cook–Levin theorem.',bodyZh:'我用 AI 辅助理解图灵机、哥德尔不完备定理的证明，以及计算复杂性中的问题，从 P 与 NP 到库克–莱文定理，一步步追问背后的定义和推理。',tags:['Mathematical logic','Complexity theory'],tagsZh:['数理逻辑','计算复杂性']},
+  {title:'Games, strategies & learning',zh:'游戏、策略与学习',body:'Game theory and reinforcement learning connect two of my interests. I’ve explored how PPO and Transformers might model decisions in Slay the Spire, and how an agent could learn to fight bosses in The Binding of Isaac.',bodyZh:'博弈论和强化学习连接了我的两种兴趣。我探索过如何用 PPO 和 Transformer 为《杀戮尖塔》中的决策建模，也讨论过让智能体学习《以撒的结合》Boss 战的思路。',tags:['Game theory','Reinforcement learning'],tagsZh:['博弈论','强化学习']},
+  {title:'Building my own AI tools',zh:'把 AI 工具搭起来',body:'With AI assistance, I’ve deployed websites, run local language models, and set up image and video generation workflows on cloud GPUs. I also experiment with game-text translation, structured validation, and messaging automation.',bodyZh:'我借助 AI 部署网站、运行本地语言模型，在云端 GPU 上搭建图像与视频生成工作流，也尝试游戏文本翻译、结构校验和聊天自动化。',tags:['Local models','Web deployment','Automation'],tagsZh:['本地模型','网站部署','自动化']},
+  {title:'Following a question into practice',zh:'顺着兴趣，动手试试',body:'A Minecraft server can turn into a lesson in hosting, configuration, and networking. I like using AI to learn what a small project needs, try it out, and keep digging when something doesn’t work.',bodyZh:'搭一个 Minecraft 服务器，也能顺带学到服务器选型、配置和网络知识。我喜欢带着具体的问题找 AI 讨论，动手尝试，再沿着遇到的问题继续学下去。',tags:['Minecraft','Servers & networking'],tagsZh:['Minecraft','服务器与网络']}
+];
+---
+<section class="learning wrap" id="learning">
+  <div class="section-head"><div><p class="eyebrow">{t('LEARNING WITH AI','用 AI 自学与探索')}</p><h2>{t('Curiosity leads the way.','让好奇心带路。')}</h2></div><p>{t('A question, a conversation, then something to try.','从一个问题、一场对话，到一次动手尝试。')}</p></div>
+  <p class="learning-intro">{t('AI has become a favourite way for me to learn. I ask for clear definitions, unpack proofs step by step, and test ideas through code. One question often leads me into a subject I hadn’t planned to study.','我很喜欢用 AI 自学：追问清晰的定义，把证明一步步拆开，再用代码尝试自己的想法。一个问题常常会把我带进原本没打算接触的领域。')}</p>
+  <div class="learning-grid">{explorations.map(item=><article><h3>{zh?item.zh:item.title}</h3><p>{zh?item.bodyZh:item.body}</p><div class="tags">{(zh?item.tagsZh:item.tags).map(tag=><span>{tag}</span>)}</div></article>)}</div>
+</section>
