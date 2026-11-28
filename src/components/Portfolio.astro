@@ -32,7 +32,7 @@ const base = 'https://me.zhouyu16228057.win';
 
 <section class="personal-background wrap"><div class="honors"><p class="eyebrow">{t('DISTINCTIONS','奖项与荣誉')}</p><ul>{s.awards.map(award=><li><h3>{zh?award.zh:award.name}</h3><p>{zh?award.detailZh:award.detail}</p></li>)}</ul></div><div class="languages"><p class="eyebrow">{t('LANGUAGES','语言')}</p>{s.languages.map(language=><div class="language-row"><h3>{zh?language.zh:language.name}</h3><p>{zh?language.levelZh:language.level}</p></div>)}<div class="course-highlights"><h3>{t('Coursework highlights','课程亮点')}</h3><p>{t('Group Theory · 9.5/10','群论 · 9.5/10')}</p><p>{t('Mathematical Methods in Theoretical Physics · 9.0/10','理论物理数学方法 · 9.0/10')}</p><p>{t('Machine Learning for Physics and Astronomy · 9.0/10','物理与天文学机器学习 · 9.0/10')}</p></div></div></section>
 <section class="off-duty wrap" id="interests"><div><p class="eyebrow">{t('AWAY FROM THE DESK','日常与兴趣')}</p><h2>{t('A few other things','也聊点')}<br/><em>{t('I enjoy.','研究之外的事。')}</em></h2></div><div class="interests-copy"><p>{t('I enjoy chess and indie games, especially The Binding of Isaac and Slay the Spire. I also like piano and hiking in nature. My interests are wide-ranging; I’m always curious to see and try something new.','我喜欢国际象棋和独立游戏，尤其是《以撒的结合》和《杀戮尖塔》，也喜欢钢琴、走进大自然徒步。我的兴趣很广，总想多看看、多试试。')}</p><div class="interest-list"><span>{t('The Binding of Isaac','以撒的结合')}</span><span>{t('Slay the Spire','杀戮尖塔')}</span><span>{t('Chess','国际象棋')}</span><span>{t('Piano','钢琴')}</span><span>{t('Hiking','徒步')}</span></div></div></section>
-<section class="contact wrap" id="contact"><p class="eyebrow">{t('LET’S CONNECT','保持联系')}</p><h2>{t('Good questions start','好的问题，始于')}<br/><em>{t('with a conversation.','一次交流。')}</em></h2><p>{t('Want to talk physics, mathematics, machine learning—or a good game? I’d love to hear from you.','聊物理、数学、机器学习，或者分享一款好游戏，都欢迎联系。')}</p><a class="email" href={`mailto:${s.social.email}`}>{s.social.email}</a></section>
+<section class="contact wrap" id="contact"><p class="eyebrow">{t('LET’S CONNECT','保持联系')}</p><h2>{t('Good questions start','好的问题，始于')}<br/><em>{t('with a conversation.','一次交流。')}</em></h2><p>{t('I welcome conversations about physics, mathematics, machine learning, and interesting questions in mathematical logic and theoretical computer science.','欢迎交流物理、数学、机器学习，以及数理逻辑与理论计算机科学中的有趣问题。')}</p><a class="email" href={`mailto:${s.social.email}`}>{s.social.email}</a></section>
 </main><footer class="wrap"><span>© {new Date().getFullYear()} Yu Zhou</span><div><a href={s.social.github}>GitHub</a><a href="https://github.com/RyanFitzgerald/devportfolio">{t('Built from DevPortfolio','基于 DevPortfolio')}</a><a href="#main">{t('Back to top','返回顶部')}</a></div></footer>
 <script>
 const button = document.querySelector<HTMLButtonElement>('#rotate');
@@ -46,4 +46,5 @@ button?.addEventListener('click', () => {
   label.textContent = `${angle}°`;
 });
 </script></body></html>
+
 
