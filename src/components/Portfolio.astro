@@ -1,6 +1,7 @@
 ---
 import {siteConfig as s} from '../config';
 import Learning from './Learning.astro';
+import Analytics from './Analytics.astro';
 import '../styles/global.css';
 const {zh = false} = Astro.props;
 const t = (en:string, cn:string) => zh ? cn : en;
@@ -15,6 +16,7 @@ const base = 'https://me.zhouyu16228057.win';
 <link rel="alternate" hreflang="en" href={base+'/'}/><link rel="alternate" hreflang="zh-CN" href={base+'/zh'}/>
 <meta property="og:title" content="Yu Zhou · Physics & Machine Learning"/><meta property="og:description" content={s.description}/><meta property="og:type" content="website"/>
 </head><body>
+<Analytics />
 <a class="skip" href="#main">{t('Skip to content','跳转到正文')}</a>
 <header class="nav wrap"><a class="brand" href={zh?'/zh':'/'} aria-label="Yu Zhou home"><span class="monogram">yz.</span><span>YU ZHOU</span></a><nav aria-label={t('Main navigation','主导航')}><a href="#work">{t('Research','研究')}</a><a href="#about">{t('About','关于')}</a><a href="#contact">{t('Contact','联系')}</a><a class="lang" href={zh?'/':'/zh'} lang={zh?'en':'zh-CN'}>{zh?'EN':'中文'}</a></nav></header>
 <main id="main"><section class="hero wrap">
